@@ -6,6 +6,8 @@
 
 SnowDesk 是一款 macOS 桌面美化应用，将实时降雪、积雪物理模拟、复古像素角色和互动式桌面生态结合在一起。
 
+![SnowDesk 实机截图，雪花飘过圣诞壁纸，像素村民站在 Dock 积雪上](docs/media/snowdesk-desktop.png)
+
 ## ✨ Features | 功能特色
 
 - ❄️ 实时动态降雪
@@ -35,7 +37,7 @@ They walk, play, interact, rest and explore your desktop.
 
 ## 📥 Installation | 安装
 
-前往 [GitHub Releases](https://github.com/Tjs147852369/macos-swift-swiftui-spritekit-desktop-pet-pixel-art-christmas-snow-desktop-customization-open-source/releases) 页面下载最新版本。
+前往 [GitHub Releases](https://github.com/Tjs147852369/SNOWDESK/releases) 页面下载最新版本。
 
 1. 下载 `SnowDesk-1.9.1.dmg`。
 2. 打开安装包。
